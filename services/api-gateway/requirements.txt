@@ -30,7 +30,7 @@ qrcode[pil]==8.2  # QR code generation for 2FA setup
 openai==2.8.1
 
 # Rate Limiting
-slowapi==0.1.9
+slowapi==0.1.10
 
 # Structured Logging
 structlog==25.5.0
